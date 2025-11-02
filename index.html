@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maze Search</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,300&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div>
+        <h1 class="title" data-title>Depth First Search</h1>
+
+        <div class="maze__wrapper">
+
+            <div>
+                <div class="maze" data-maze></div>
+                <div class="info__container info__bottom">
+                    ℹ️ Click on the cells to add walls.
+                </div>
+            </div>
+
+            <div class="maze__btn-container">
+                <button class="btn" data-search="Deep First Search">Depth First Search</button>
+                <button class="btn" data-search="Breadth First Search">Breadth First Search</button>
+                <button class="btn" data-search="Greedy Best First Search">Greedy Best First Search</button>
+                <button class="btn" data-search="A* Search">A* Search</button>
+
+                <div class="info__wrapper">
+                    <div class="info__container">
+                        <div class="box start"></div> Start cell
+                    </div>
+                    <div class="info__container">
+                        <div class="box goal"></div> Goal cell
+                    </div>
+                    <div class="info__container">
+                        <div class="box empty"></div> Empty cell
+                    </div>
+                    <div class="info__container">
+                        <div class="box wall"></div> Wall cell
+                    </div>
+                    <div class="info__container">
+                        <div class="box visited"></div> Visited cell
+                    </div>
+                    <div class="info__container">
+                        <div class="box solution"></div> Solution cell
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <script src="index.js" type="module"></script>
+    </div>
+</body>
+
+</html>
